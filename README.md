@@ -189,24 +189,4 @@ collections-propensity-model/
 └── README.md
 ```
 
----
 
-## 🌍 European Market Relevance
-
-This project maps directly to use cases in European fintech and lending:
-
-- **Buy Now Pay Later (BNPL)** firms (Klarna, Afterpay model) — same collections propensity problem
-- **Challenger banks** (Revolut, N26) — delinquency management at scale
-- **Debt purchasers / Credit funds** — portfolio-level recovery scoring
-- **EU AI Act alignment** — no PII features, model transparency via explainability-ready architecture
-
----
-
-## 👤 Author
-
-Built by a data scientist with hands-on experience in NBFC collections operations, bridging domain expertise with ML engineering.
-
----
-
-## 📄 License
-MIT License
